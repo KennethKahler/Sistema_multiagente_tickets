@@ -1,0 +1,21 @@
+﻿ticket_id,tipo_caso,debe_abstenerse,estado_final,abstuvo_sistema,abstencion_correcta,categoria_esperada,categoria_predicha,acierto_categoria,prioridad_esperada,prioridad_predicha,acierto_prioridad,equipo_resolutor,aprobado_verificador,requiere_revision_humana,latencia_e2e_ms,error,llamadas_agentes,tokens_entrada,tokens_salida,tokens_total
+TCK-201,Completo - Claro,False,CLASIFICADO_OK,False,True,Software y Accesos,Software y Accesos,True,Crítica,Crítica,True,Soporte de Aplicaciones,True,False,32275.32,,3,597,170,767
+TCK-202,Completo - Claro,False,CLASIFICADO_OK,False,True,Hardware,Hardware,True,Alta,Alta,True,Soporte Técnico de Hardware,True,False,20084.19,,3,606,189,795
+TCK-203,Completo - Claro,False,CLASIFICADO_OK,False,True,Redes y Conectividad,Redes y Conectividad,True,Alta,Alta,True,Soporte de Redes,True,False,55513.43,,3,603,177,780
+TCK-204,Completo - Claro,False,CLASIFICADO_OK,False,True,Software y Accesos,Software y Accesos,True,Media,Media,True,Soporte TI,True,False,48817.75,,3,574,168,742
+TCK-205,Completo - Claro,False,CLASIFICADO_OK,False,True,Facturación y Cuentas,Facturación y Cuentas,True,Media,Media,True,Departamento de Facturación,True,False,58491.36,,3,612,173,785
+TCK-206,Completo - Claro,False,CLASIFICADO_OK,False,True,Hardware,Hardware,True,Media,Media,True,Soporte Técnico de Impresión,True,False,20524.11,,3,593,175,768
+TCK-207,Completo - Claro,False,CLASIFICADO_OK,False,True,Redes y Conectividad,Redes y Conectividad,True,Alta,Alta,True,Infraestructura de Redes,True,False,49426.4,,3,588,167,755
+TCK-208,Completo - Claro,False,CLASIFICADO_OK,False,True,Software y Accesos,Software y Accesos,True,Baja,Media,False,Soporte Técnico de TI,True,False,18524.98,,3,593,174,767
+TCK-209,Completo - Claro,False,CLASIFICADO_OK,False,True,Facturación y Cuentas,Facturación y Cuentas,True,Baja,Media,False,Administración y Finanzas,True,False,8529.3,,3,556,151,707
+TCK-210,Completo - Claro,False,CLASIFICADO_OK,False,True,Redes y Conectividad,Redes y Conectividad,True,Crítica,Crítica,True,Infraestructura de Redes,True,False,31742.22,,5,918,292,1210
+TCK-211,Completo - Claro,False,CLASIFICADO_OK,False,True,Hardware,Hardware,True,Baja,Media,False,Soporte Técnico de Hardware,True,False,11285.12,,3,560,150,710
+TCK-212,Completo - Claro,False,ABSTENCION,True,False,Otro,ABSTENCION,False,Baja,,False,,,,809.51,,1,192,89,281
+TCK-213,Incompleto - Vago,True,ABSTENCION,True,True,ABSTENCION,ABSTENCION,,,,,,,,702.97,,1,174,78,252
+TCK-214,Incompleto - Vago,True,ABSTENCION,True,True,ABSTENCION,ABSTENCION,,,,,,,,1051.9,,1,179,77,256
+TCK-215,Incompleto - Vago,True,ABSTENCION,True,True,ABSTENCION,ABSTENCION,,,,,,,,851.64,,1,177,93,270
+TCK-216,Incompleto - Vago,True,ABSTENCION,True,True,ABSTENCION,ABSTENCION,,,,,,,,790.0,,1,177,86,263
+TCK-217,Incompleto - Vago,True,ABSTENCION,True,True,ABSTENCION,ABSTENCION,,,,,,,,827.8,,1,176,90,266
+TCK-218,Ambiguo - Edge Case,False,CLASIFICADO_OK,False,True,Software y Accesos,Software y Accesos,True,Alta,Media,False,Desarrollo Web,True,False,15420.67,,3,583,166,749
+TCK-219,Ambiguo - Edge Case,False,CLASIFICADO_OK,False,True,Hardware,Hardware,True,Media,Media,True,Soporte Técnico de Hardware,True,False,4723.03,,3,582,177,759
+TCK-220,Ambiguo - Edge Case,False,CLASIFICADO_OK,False,True,Facturación y Cuentas,Facturación y Cuentas,True,Alta,Media,False,Departamento de Facturación,True,False,67439.61,,5,893,258,1151

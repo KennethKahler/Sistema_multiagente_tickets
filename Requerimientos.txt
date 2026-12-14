@@ -1,0 +1,7 @@
+google-genai
+pydantic
+streamlit
+python-dotenv
+pandas
+
+No olvides agregar tu key de google api keys:https://aistudio.google.com/api-keys 

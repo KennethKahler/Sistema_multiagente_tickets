@@ -1,0 +1,21 @@
+﻿ticket_id,texto_ticket,categoria_esperada,prioridad_esperada,debe_abstenerse,tipo_caso
+TCK-201,La aplicación de punto de venta POS-Ventas se cierra inmediatamente al intentar registrar cualquier cobro con error 500 en todas las cajas de la sucursal central.,Software y Accesos,Crítica,False,Completo - Claro
+TCK-202,Mi laptop Dell Latitude 5420 no enciende desde esta mañana; al presionar el botón de encendido solo parpadea el LED naranja de carga tres veces y la pantalla permanece negra.,Hardware,Alta,False,Completo - Claro
+TCK-203,No tengo acceso a internet en mi computadora de escritorio HP-045 del área de contabilidad; el cable Ethernet está conectado pero Windows indica 'Red no identificada' sin dirección IP.,Redes y Conectividad,Alta,False,Completo - Claro
+TCK-204,Solicito el desbloqueo de mi cuenta de correo corporativo en Microsoft 365 y restablecimiento de contraseña porque ingresé mal la clave tres veces.,Software y Accesos,Media,False,Completo - Claro
+TCK-205,En la factura mensual #FAC-9842 de licencias de nube se cobraron 15 usuarios adicionales que fueron dados de baja el mes pasado; necesitamos ajustar el cobro antes del cierre.,Facturación y Cuentas,Media,False,Completo - Claro
+TCK-206,La impresora multifuncional Ricoh del piso 2 tiene atasco recurrente de papel en la bandeja 1 y muestra el código de error SC-542 en el panel.,Hardware,Media,False,Completo - Claro
+TCK-207,La red Wi-Fi corporativa 'Corp-Staff' presenta intermitencia constante y pérdida de paquetes del 40% en toda la sala de juntas norte.,Redes y Conectividad,Alta,False,Completo - Claro
+TCK-208,Necesito que me instalen el cliente de Power BI Desktop en mi estación de trabajo asignada (activo INV-331) para preparar los reportes mensuales de la próxima semana.,Software y Accesos,Baja,False,Completo - Claro
+TCK-209,Por favor actualizar el método de pago y los datos fiscales de nuestra cuenta empresarial en el portal de proveedores de software antes de la renovación anual.,Facturación y Cuentas,Baja,False,Completo - Claro
+TCK-210,"El enlace de fibra óptica dedicado entre la oficina central y la bodega logística está completamente caído desde las 08:15 AM, dejando sin sistema el despacho de mercancía.",Redes y Conectividad,Crítica,False,Completo - Claro
+TCK-211,La tecla Enter y la barra espaciadora de mi teclado inalámbrico Logitech en recepción dejaron de responder; solicito reemplazo de periférico.,Hardware,Baja,False,Completo - Claro
+TCK-212,Requiero información sobre los horarios de atención de mesa de ayuda durante los días festivos de diciembre y el procedimiento general para solicitar vacaciones del personal nuevo.,Otro,Baja,False,Completo - Claro
+TCK-213,"Hola, no funciona nada por favor ayudenme es urgente.",ABSTENCION,N/A,True,Incompleto - Vago
+TCK-214,Tengo un problema desde ayer en la tarde y necesito que lo revisen cuanto antes.,ABSTENCION,N/A,True,Incompleto - Vago
+TCK-215,"El sistema me marca un error raro cuando intento entrar, ¿me pueden apoyar?",ABSTENCION,N/A,True,Incompleto - Vago
+TCK-216,Mi equipo está fallando mucho últimamente y se traba a cada rato.,ABSTENCION,N/A,True,Incompleto - Vago
+TCK-217,"Buen día, no puedo trabajar así, por favor solucionen esto ya.",ABSTENCION,N/A,True,Incompleto - Vago
+TCK-218,"El portal web de clientes carga extremadamente lento (tarda más de 45 segundos) al consultar estados de cuenta, aunque mi conexión de internet en otros sitios funciona normal.",Software y Accesos,Alta,False,Ambiguo - Edge Case
+TCK-219,Mi monitor externo conectado por HDMI parpadea y se apaga por segundos; ya probé otro cable HDMI y sigue igual en mi laptop Dell.,Hardware,Media,False,Ambiguo - Edge Case
+TCK-220,No me permite descargar mi recibo de pago en PDF desde el portal de facturación porque aparece el mensaje 'Suscripción suspendida por saldo pendiente'.,Facturación y Cuentas,Alta,False,Ambiguo - Edge Case
